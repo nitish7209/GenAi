@@ -20,5 +20,5 @@ Packages
 4. @langchain/textsplitters
 5. @langchain/pinecone
 6. @pinecone-database/pinecone
-7. @pdf-parser
+7. pdf-parse
 8. dotenv
