@@ -10,9 +10,9 @@ const llm = new ChatGroq({
 })
 
 
-const getLlmResponse = async ( prompt ) =>{
+export const getLlmResponse = async ( prompt ) =>{
     const aiMsg = await llm.invoke(prompt)
-    return aiMsg
+    return aiMsg.content
 }
 
 

@@ -4,4 +4,4 @@
  let prompt = "What is reactJs?"
  
 let res = await getLlmResponse(prompt)
-console.log(res.content)
+console.log(res)
